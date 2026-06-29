@@ -1,0 +1,67 @@
+.game-card {
+  border: 1px solid var(--border);
+  padding: 14px 16px;
+  min-width: 130px;
+  background: var(--bg-secondary);
+}
+
+.game-card--in {
+  border-color: rgba(255, 68, 68, 0.4);
+}
+
+.game-card__live-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.game-card__period {
+  font-size: 11px;
+  color: var(--live);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.game-card__status-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+.game-card__teams {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.game-card__team {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.game-card__abbr {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+.game-card__score {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: -0.02em;
+}
+
+.game-card__abbr.winner {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.game-card__score.winner {
+  color: var(--text);
+}

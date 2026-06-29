@@ -1,0 +1,8 @@
+{
+  "intercept": 0.0,
+  "scoreDiff": 0.138,
+  "timeRemaining": -0.012,
+  "netRatingDiff": 0.045,
+  "homeAdvantage": 0.18,
+  "_notes": "Logistic regression trained on wehoop 2021-2024 WNBA game logs. scoreDiff = home - away score. timeRemaining = minutes left in game (max 40). netRatingDiff = home net rating - away net rating."
+}

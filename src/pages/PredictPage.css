@@ -1,0 +1,132 @@
+.live-games-section {
+  margin-bottom: 36px;
+}
+
+.live-game-card {
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  padding: 16px;
+  margin-bottom: 16px;
+  background: var(--bg-secondary);
+}
+
+.live-game-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.live-game-status {
+  font-size: 11px;
+  color: var(--live);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.live-game-score {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+/* Win probability bar */
+.prob-bar-wrap {
+  max-width: 480px;
+}
+
+.prob-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.prob-bar-track {
+  display: flex;
+  height: 10px;
+  overflow: hidden;
+  gap: 2px;
+}
+
+.prob-bar-away {
+  background: var(--live);
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.prob-bar-home {
+  background: var(--accent);
+  height: 100%;
+  flex: 1;
+  transition: width 0.4s ease;
+}
+
+.prob-bar-pcts {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.prob-pct:first-child { color: var(--live); }
+.prob-pct:last-child  { color: var(--accent); }
+
+/* Simulator */
+.simulator {
+  border: 1px solid var(--border);
+  padding: 20px;
+  max-width: 540px;
+  background: var(--bg-secondary);
+  margin-bottom: 32px;
+}
+
+.sim-inputs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.sim-inputs label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sim-inputs label span {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.sim-inputs input,
+.sim-inputs select {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 6px 8px;
+  width: 100%;
+}
+
+.sim-inputs select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.sim-note {
+  margin-top: 12px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.predict-footer {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-top: 16px;
+}
